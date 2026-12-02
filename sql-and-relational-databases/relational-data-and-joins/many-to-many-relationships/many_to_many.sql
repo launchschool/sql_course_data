@@ -46,7 +46,7 @@ ALTER TABLE ONLY books ALTER COLUMN id SET DEFAULT nextval('books_id_seq'::regcl
 ALTER TABLE ONLY categories ALTER COLUMN id SET DEFAULT nextval('categories_id_seq'::regclass);
 
 INSERT INTO books VALUES (1, 'A Tale of Two Cities', 'Charles Dickens');
-INSERT INTO books VALUES (2, 'Harry Potter', 'J. K. Rowling');
+INSERT INTO books VALUES (2, 'A Wizard of Earthsea', 'Ursula K. Le Guin');
 INSERT INTO books VALUES (3, 'Einstein: His Life and Universe', 'Walter Isaacson');
 
 
